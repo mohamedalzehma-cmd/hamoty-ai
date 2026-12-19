@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#070b14" />
+  <title>Hamoty AI — Turn PDFs Into Smart Notes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Hamoty home">
+      <span class="brand-mark">H<span>✦</span></span>
+      <span class="brand-name">Hamoty<span>AI</span></span>
+    </a>
+    <nav class="nav-links">
+      <a class="active" href="#home">Home</a><a href="#features">Features</a><a href="#how">How it works</a>
+    </nav>
+    <a class="top-cta" href="#upload">Get started <span>↗</span></a>
+    <button class="menu-toggle" aria-label="Open menu">☰</button>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="spark">✦</span> YOUR AI STUDY PARTNER</div>
+        <h1>Turn your PDFs<br>into <span>smart notes.</span></h1>
+        <p class="hero-sub">Upload. Understand. Study smarter.</p>
+        <p class="hero-description">Make every lecture easier. Hamoty organizes your material into clear summaries, key concepts and practice questions.</p>
+        <div class="hero-points">
+          <span>✓ Topic-by-topic notes</span><span>✓ Clear explanations</span><span>✓ Smart revision</span>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Hamoty AI dragon emblem">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="dragon-glow"></div>
+        <div class="dragon-symbol">H</div>
+        <div class="dragon-caption"><span class="status-dot"></span> READY TO HELP YOU LEARN</div>
+        <div class="floating-card card-top"><span>✦</span> AI-powered learning</div>
+        <div class="floating-card card-bottom"><b>PDF</b> → Smart notes</div>
+      </div>
+    </section>
+
+    <section class="upload-section" id="upload">
+      <div class="section-heading">
+        <div><div class="eyebrow">LET'S GET STARTED</div><h2>Your next great study session <span>starts here.</span></h2></div>
+        <p>One file in. A clearer way to study out.</p>
+      </div>
+      <div class="workspace">
+        <div class="drop-zone" id="dropZone" tabindex="0" role="button" aria-label="Choose a PDF file">
+          <input id="pdfInput" type="file" accept="application/pdf,.pdf" hidden>
+          <div class="upload-icon"><span>↑</span></div>
+          <h3 id="fileTitle">Drop your PDF here</h3>
+          <p id="fileSubtitle">or <button class="text-button" id="browseBtn">browse files</button> from your device</p>
+          <div class="file-hint">PDF files only <i>•</i> Max size depends on your server setup</div>
+          <div class="file-selected" id="fileSelected" hidden></div>
+        </div>
+        <aside class="settings-panel">
+          <div class="settings-title"><span class="settings-icon">⚙</span><div><b>Summary style</b><small>Choose how detailed your notes should be</small></div></div>
+          <div class="level-options">
+            <button class="level" data-level="brief"><span>⚡</span><b>Brief</b><small>Quick overview</small></button>
+            <button class="level selected" data-level="standard"><span>✦</span><b>Standard</b><small>Balanced notes</small></button>
+            <button class="level" data-level="detailed"><span>◈</span><b>Detailed</b><small>Deep explanation</small></button>
+          </div>
+          <label class="language-label" for="language">Explanation language</label>
+          <select id="language"><option value="ar">Arabic + English terms</option><option value="en">English</option></select>
+          <button class="primary-button" id="summarizeBtn">Prepare my notes <span>→</span></button>
+          <p class="privacy-note">Your study files are only used to create your notes.</p>
+        </aside>
+      </div>
+      <div class="message" id="message" role="status" aria-live="polite"></div>
+    </section>
+
+    <section class="features" id="features">
+      <div class="eyebrow">BUILT FOR BETTER STUDYING</div>
+      <h2>More than a summary.<br><span>Your study sidekick.</span></h2>
+      <div class="feature-grid">
+        <article class="feature-card"><div class="feature-icon">▤</div><h3>Organized notes</h3><p>Break long lectures into clean topics and chapters.</p></article>
+        <article class="feature-card"><div class="feature-icon">✧</div><h3>Clear explanations</h3><p>Understand key ideas with simple, structured explanations.</p></article>
+        <article class="feature-card"><div class="feature-icon">⌘</div><h3>Practice questions</h3><p>Review with MCQs, true or false, and short questions.</p></article>
+        <article class="feature-card"><div class="feature-icon">☷</div><h3>Final revision</h3><p>Keep the most important points together before exams.</p></article>
+      </div>
+    </section>
+  </main>
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">H<span>✦</span></span><span class="brand-name">Hamoty<span>AI</span></span></a><p>Learn smart. Achieve more.</p><small>© 2026 Hamoty AI. All rights reserved.</small></footer>
+  <script src="script.js"></script>
+</body>
+</html>
